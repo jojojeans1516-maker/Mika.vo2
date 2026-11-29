@@ -1,0 +1,8 @@
+{
+  "name": "mika-vo2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MIKA.VO2 : créer sa vidéo publicitaire avec un agent IA intégré",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
